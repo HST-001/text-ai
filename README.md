@@ -1,0 +1,2 @@
+# text-ai
+for learning
